@@ -1,0 +1,8 @@
+NAME="Virtual machine (EFI)"
+ID=efi
+MER_HA_DEVICE=efi
+MER_HA_VENDOR=qemu
+VERSION="NEMOVER"
+VERSION_ID=NEMOVER
+PRETTY_NAME="Virtual machine (EFI) NEMOVER"
+HOME_URL="https://nemomobile.net/"
